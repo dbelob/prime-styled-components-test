@@ -157,9 +157,9 @@ export default function App() {
                                 <Gallery.Download>
                                     <Download />
                                 </Gallery.Download>
-                                <button className="p-gallery-action" onClick={() => setOpen(false)}>
+                                <Gallery.FullScreen>
                                     <Times />
-                                </button>
+                                </Gallery.FullScreen>
                             </Gallery.Header>
                             <Gallery.Content>
                                 <Gallery.Item>
